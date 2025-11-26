@@ -1,0 +1,7 @@
+path: D:/MIE-YOLO/dataset
+train: ../Weed/images/train
+val: ../Weed/images/val
+test: ../Weed/images/test
+
+nc: 8
+names: ['asthma-plant', 'beggars-tick', 'crab-grass', 'dog-s-tongue', 'goatweed', 'hagonoy', 'nut-grass', 'shameplant']

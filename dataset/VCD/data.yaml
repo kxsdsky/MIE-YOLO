@@ -1,0 +1,7 @@
+path: D:/MIE-YOLO/dataset
+train: ../VCD/images/train
+val: ../VCD/images/val
+test: ../VCD/images/test
+
+nc: 6
+names: ['bean', 'stem_bean', 'maize', 'stem_maize', 'leek', 'stem_leek']

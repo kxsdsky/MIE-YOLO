@@ -1,0 +1,7 @@
+path: D:/MIE-YOLO/dataset
+train: ../ImageWeeds/images/train
+val: ../ImageWeeds/images/val
+test: ../ImageWeeds/images/test
+
+nc: 5
+names: ['ragweed', 'waterhemp', 'horseweed', 'redrootpigweed', 'kochia']
